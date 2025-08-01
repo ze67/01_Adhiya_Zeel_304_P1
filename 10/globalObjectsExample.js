@@ -10,7 +10,7 @@ console.log("Process ID:", process.pid);
 console.log("Node version:", process.version);
 console.log("Platform:", process.platform);
 
-global.myAppName = "NodeJS Global Demo";
+global.myAppName = "NodeJS !! Global Demo";
 
 function showAppName() {
   console.log("App Name from global object:", global.myAppName);
